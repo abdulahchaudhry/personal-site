@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio Abdullah Chaudhry</title>
+  <meta name="description" content="Abdullah Chaudhry is a 16-year-old developer in Lahore building with Python, studying AI agents, cybersecurity, and distributed system architectures.">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#08090a">
+  <meta property="og:title" content="Abdullah Chaudhry · Python, AI & Systems">
+  <meta property="og:description" content="16-year-old developer in Lahore building with Python, researching AI agents, cybersecurity, and system design.">
+  <meta property="og:image" content="assets/abdullah.jpg">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2308090a'/%3E%3Cpath d='M18 46 32 18l14 28M24 38h16' fill='none' stroke='%23ffb224' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  
+  <!-- Global Scroll Progress Meter -->
+  <div class="scroll-tracker" id="scroll-tracker" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+  <div id="top-sentinel" aria-hidden="true"></div>
+
+  <!-- Global Header -->
+  <header class="nav" id="site-nav">
+    <div class="nav__inner">
+      <a class="nav__monogram" href="#about" aria-label="Abdullah Chaudhry, back to top">
+        <span class="mono-bracket">[</span>AC<span class="accent">.</span><span class="mono-bracket">]</span>
+      </a>
+      <div class="nav__status">
+        <span class="status-pulse" aria-hidden="true"></span>
+        <span class="status-text">Available for internships</span>
+      </div>
+      <nav class="nav__links" aria-label="Primary navigation">
+        <a href="#about" class="nav__link"><span class="nav__num">01.</span> About</a>
+        <a href="#projects" class="nav__link"><span class="nav__num">02.</span> Projects</a>
+        <a href="#domains" class="nav__link"><span class="nav__num">03.</span> Focus</a>
+        <a href="#contact" class="nav__link"><span class="nav__num">04.</span> Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- SECTION 1: HERO & ABOUT -->
+    <section id="about" class="hero-section">
+      <div class="hero">
+        <div class="hero__copy">
+          <div class="hero__badge">
+            <span class="hero__badge-dot"></span>
+            <span>SYSTEM READY</span>
+          </div>
+          <h1 class="hero__title">
+            <span class="title-row">Abdullah</span>
+            <span class="title-row">Chaudhry<span class="accent">.</span></span>
+          </h1>
+          <p class="hero__bio">
+            A 16 Year Old Builder From Lahore, Pakistan. Write Python, Build Autonomous AI Agents, Study Cybersecurity And Network Protocols.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#projects" data-magnetic>
+              <span>See the work</span>
+              <span class="btn__icon" aria-hidden="true">↓</span>
+            </a>
+            <a class="btn btn--secondary" href="https://github.com/abdulahchaudhry" target="_blank" rel="noopener noreferrer" data-magnetic>
+              <span>GitHub</span>
+              <span class="btn__icon" aria-hidden="true">↗</span>
+            </a>
+          </div>
+          <div class="hero__metrics">
+            <div class="metric">
+              <span class="metric__val">16</span>
+              <span class="metric__label">Age / Lahore, PK</span>
+            </div>
+            <div class="metric__divider" aria-hidden="true"></div>
+            <div class="metric">
+              <span class="metric__val">Python</span>
+              <span class="metric__label">Core Stack</span>
+            </div>
+            <div class="metric__divider" aria-hidden="true"></div>
+            <div class="metric">
+              <span class="metric__val">AI & Security</span>
+              <span class="metric__label">Primary Focus</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="avatar">
+          <div class="avatar__frame">
+            <div class="avatar__hud-tl" aria-hidden="true">COORD: 31.5204° N, 74.3587° E</div>
+            <div class="avatar__hud-br" aria-hidden="true">ID: AC-09</div>
+            <div class="avatar__img-wrap">
+              <img src="assets/abdullah.jpg" alt="Portrait of Abdullah Chaudhry" width="400" height="500" fetchpriority="high">
+            </div>
+            <div class="avatar__scanline" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- KINETIC MARQUEE -->
+      <div class="skills" role="region" aria-label="Skills ticker">
+        <div class="marquee">
+          <div class="marquee__track">
+            <ul class="marquee__group">
+              <li>Python</li>
+              <li>Machine Learning</li>
+              <li>AI Agents & Automation</li>
+              <li>Cybersecurity</li>
+              <li>Networking & Protocols</li>
+              <li>System Architecture</li>
+              <li>Linux Toolchains</li>
+              <li>Git</li>
+            </ul>
+            <ul class="marquee__group" aria-hidden="true">
+              <li>Python</li>
+              <li>Machine Learning</li>
+              <li>AI Agents & Automation</li>
+              <li>Cybersecurity</li>
+              <li>Networking & Protocols</li>
+              <li>System Architecture</li>
+              <li>Creative Direction</li>
+              <li>Git</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: PROJECTS (CLEAN TERMINAL IMAGE REVERTED) -->
+    <section id="projects" class="section projects">
+      <div class="projects__run" id="projects-track">
+        <div class="projects__stage">
+          <div class="projects__ghost-wrap" aria-hidden="true">
+            <div class="projects__ghost" id="projects-ghost">
+              <span>TMDB CLI · TMDB CLI · TMDB CLI · TMDB CLI · </span>
+            </div>
+          </div>
+
+          <div class="projects__inner">
+            <div class="section-head">
+              <div class="eyebrow">
+                <span class="eyebrow__indicator"></span>
+                <span>Selected work</span>
+              </div>
+              <h2 class="section-title">Built to run<br>in a terminal.</h2>
+            </div>
+
+            <article class="project">
+              <div class="project__body">
+                <p class="project__path">~/projects/tmdb-cli</p>
+                <h3>tmdb-cli</h3>
+                <p class="project__desc">
+                  A terminal tool for TMDB. Search a title, pick from the top ten by popularity, and read the details without leaving the shell.
+                </p>
+                <ul class="project__list">
+                  <li>Top ten matches ranked by popularity</li>
+                  <li>Interactive pick, then rating, release date, votes, and overview</li>
+                  <li>One-command setup that validates your TMDB API key</li>
+                  <li>Credential isolation with git-ignored .env secrets</li>
+                </ul>
+                <ul class="chips">
+                  <li>Python</li>
+                  <li>Requests</li>
+                  <li>Rich</li>
+                  <li>python-dotenv</li>
+                  <li>TMDB API</li>
+                </ul>
+                <div class="project__cta-group">
+                  <a class="btn btn--secondary project__cta" href="https://github.com/abdulahchaudhry/tmdb-cli" target="_blank" rel="noopener noreferrer" data-magnetic>
+                    <span>View repository</span>
+                    <span class="btn__icon" aria-hidden="true">↗</span>
+                  </a>
+                  <button class="btn btn--ghost" type="button" data-copy="git clone https://github.com/abdulahchaudhry/tmdb-cli.git" data-magnetic>
+                    <span>Copy Clone URI</span>
+                  </button>
+                </div>
+              </div>
+              
+              <!-- Static Terminal Window with Demo Image -->
+              <figure class="project__shot" data-cursor="grow" data-tilt>
+                <div class="terminal__bar" aria-hidden="true">
+                  <div class="terminal__dots">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                  </div>
+                  <span class="terminal__title">bash — python3 main.py — 80×24</span>
+                </div>
+                <img src="assets/tmdb-cli-demo.png" alt="Terminal output of tmdb-cli interactive movie search" width="1200" height="630" loading="lazy">
+              </figure>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: CORE DOMAINS (ML, AI AGENTS, CYBERSECURITY, SYSTEM DESIGN) -->
+    <section id="domains" class="section domains">
+      <div class="domains__inner">
+        <div class="section-head reveal-scroll">
+          <div class="eyebrow">
+            <span class="eyebrow__indicator"></span>
+            <span>Focus & Exploration</span>
+          </div>
+          <h2 class="section-title">Engineering disciplines<br>& core interests.</h2>
+          <p class="section-subtitle">
+            Exploring software through autonomy, security, distributed scale, and machine intelligence.
+          </p>
+        </div>
+
+        <div class="domains-grid">
+          <!-- Card 1: Machine Learning -->
+          <article class="domain-card reveal-scroll" data-tilt>
+            <div class="domain-card__header">
+              <span class="domain-num">01</span>
+              <span class="domain-tag">INTELLIGENCE</span>
+            </div>
+            <h3 class="domain-card__title">Machine Learning & Deep Learning</h3>
+            <p class="domain-card__desc">
+              Understanding predictive models, mathematical foundations of neural networks, feature engineering pipelines, and training workflows using Python-based data science toolchains.
+            </p>
+            <ul class="domain-specs">
+              <li>Supervised & Unsupervised Learning</li>
+              <li>Neural Network Basics</li>
+              <li>Data Preprocessing & Embeddings</li>
+            </ul>
+          </article>
+
+          <!-- Card 2: AI Agents & Automation -->
+          <article class="domain-card reveal-scroll" data-tilt>
+            <div class="domain-card__header">
+              <span class="domain-num">02</span>
+              <span class="domain-tag">AUTONOMY</span>
+            </div>
+            <h3 class="domain-card__title">AI Agents & Automation</h3>
+            <p class="domain-card__desc">
+              Designing tool-augmented agent loops, prompt engineering workflows, and deterministic automation pipelines that allow LLMs to plan, call APIs, and execute local command sequences.
+            </p>
+            <ul class="domain-specs">
+              <li>Agentic Decision Loops & ReAct</li>
+              <li>Function Calling & API Connectors</li>
+              <li>CLI & Headless Script Automation</li>
+            </ul>
+          </article>
+
+          <!-- Card 3: Cybersecurity & Networking -->
+          <article class="domain-card reveal-scroll" data-tilt>
+            <div class="domain-card__header">
+              <span class="domain-num">03</span>
+              <span class="domain-tag">DEFENSE & PACKETS</span>
+            </div>
+            <h3 class="domain-card__title">Cybersecurity & Networking</h3>
+            <p class="domain-card__desc">
+              Studying network topologies, TCP/IP fundamentals, packet analysis, socket programming, authentication flows, and common vulnerabilities to build resilient applications.
+            </p>
+            <ul class="domain-specs">
+              <li>TCP/IP, UDP, DNS & TLS Handshakes</li>
+              <li>Packet Inspection & Socket Programming</li>
+              <li>AppSec & Secret Isolation</li>
+            </ul>
+          </article>
+
+          <!-- Card 4: System Design & Architecture -->
+          <article class="domain-card reveal-scroll" data-tilt>
+            <div class="domain-card__header">
+              <span class="domain-num">04</span>
+              <span class="domain-tag">SCALE & COMPOSITION</span>
+            </div>
+            <h3 class="domain-card__title">System Design & Architecture</h3>
+            <p class="domain-card__desc">
+              Investigating modular design patterns, caching strategies, rate limiting, relational and document schemas, and decoupling architecture for low latency and high availability.
+            </p>
+            <ul class="domain-specs">
+              <li>RESTful Architecture & Micro-APIs</li>
+              <li>Database Schema & Caching Strategies</li>
+              <li>Clean Architecture & Fault Tolerance</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: CONTACT & TRANSMISSION -->
+    <section id="contact" class="section contact">
+      <div class="contact__inner">
+        <div class="contact__head reveal-scroll">
+          <div class="eyebrow">
+            <span class="eyebrow__indicator"></span>
+            <span>Transmission</span>
+          </div>
+          <h2>Let's build<br>something.</h2>
+          <p class="contact__lead">
+            Open to internships, collaborations, and conversations about code, models, and systems.
+          </p>
+        </div>
+
+        <div class="contact__actions reveal-scroll">
+          <div class="copy-box">
+            <button class="btn btn--primary" type="button" data-copy="abdulah.chaudhry00@gmail.com" data-magnetic id="email-copy-trigger">
+              <span>Copy email address</span>
+              <span class="btn__icon" aria-hidden="true">⎘</span>
+            </button>
+            <a class="contact__mail" href="mailto:abdulah.chaudhry00@gmail.com">abdulah.chaudhry00@gmail.com</a>
+          </div>
+          <p class="contact__status" id="copy-status" role="status" aria-live="polite"></p>
+        </div>
+
+        <ul class="socials-table reveal-scroll" aria-label="Social and code channels">
+          <li>
+            <a href="https://github.com/abdulahchaudhry" target="_blank" rel="me noopener noreferrer" class="social-row">
+              <span class="social-row__idx">[01]</span>
+              <span class="social-row__network">GitHub</span>
+              <span class="social-row__handle">@abdulahchaudhry</span>
+              <span class="social-row__desc">Repositories, tools & code contributions</span>
+              <span class="social-row__arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://instagram.com/abdullahhchaudhryy" target="_blank" rel="me noopener noreferrer" class="social-row">
+              <span class="social-row__idx">[02]</span>
+              <span class="social-row__network">Instagram</span>
+              <span class="social-row__handle">@abdullahhchaudhryy</span>
+              <span class="social-row__desc">Engineering log & personal updates</span>
+              <span class="social-row__arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__block">
+        <p class="footer__brand">ABDULLAH CHAUDHRY <span class="accent">/</span> PORTFOLIO</p>
+        <p class="footer__sub">Python, AI Agents, Cybersecurity & System Architecture.</p>
+      </div>
+      <div class="footer__block footer__block--right">
+        <p class="footer__time" id="local-time">LHE // 00:00:00 PKT</p>
+        <p class="footer__loc">Lahore, Punjab, Pakistan</p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© <span id="year">2026</span> Abdullah Chaudhry. All rights reserved.</p>
+      <p class="footer__license">SYSTEM SPECIFICATION 2.6.4 // DESIGN SYSTEM ENGINE</p>
+    </div>
+  </footer>
+</body>
+</html>
